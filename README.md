@@ -3,6 +3,7 @@
 Graduate Researcher at the **Research Institute of Intelligent Complex Systems (IICS), Fudan University**, Shanghai, China.
 
 - **Academic Homepage:** [https://guogaoxing.github.io](https://guogaoxing.github.io)
+- **ORCID:** [0009-0000-6906-2304](https://orcid.org/0009-0000-6906-2304)
 - **Email:** `22210700110@m.fudan.edu.cn`
 - **Research Focus:** AI for Structural Biology, All-Modality Biomolecular Binding Affinity, *De Novo* Aptamer & Antibody/Nanobody Design, Biomolecular Structure Prediction, and Scientific Data Systems.
 
